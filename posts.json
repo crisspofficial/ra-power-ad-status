@@ -1,0 +1,96 @@
+{
+ "notes": "Daily group post = group_rotation[(day_number-2) % len(group_rotation)], where day 1 = 2026-12-11.",
+ "groups": [
+  {
+   "name": "Builders, Contractors, Realtors of Atlanta",
+   "id": "526769425502331",
+   "status": "active"
+  },
+  {
+   "name": "Home Improvement Contractors in Atlanta",
+   "id": "590382953426257",
+   "status": "active"
+  },
+  {
+   "name": "South Atlanta Contractors & Homeowners Connection",
+   "id": "628345888333606",
+   "status": "active"
+  },
+  {
+   "name": "Contractors And Referrals In Atlanta",
+   "id": "871564942971494",
+   "status": "declined our ad – skip"
+  },
+  {
+   "name": "Atlanta Home Remodeling and Local Contractors",
+   "id": "295118502305908",
+   "status": "removed our ad – skip"
+  },
+  {
+   "name": "Atlanta Small Business Contractors, Home Improvement Services Georgia",
+   "id": "428084838117835",
+   "status": "asks for an email to post – skip"
+  }
+ ],
+ "group_rotation": [
+  {
+   "image": "assets/00-RA-Power-Products-and-Installation.jpg",
+   "label": "Master – all products & installation",
+   "text": "⚡ ELECTRICAL PRODUCTS & INSTALLATION – METRO ATLANTA ⚡\n\nRA POWER ELECTRIC supplies AND installs everything below. Call or text for a free quote on the product, the installation, or both.\n\n1. OUTLETS & RECEPTACLES\n   Standard 15 Amp Outlets • 20 Amp Outlets • GFCI Outlets • USB Charging Outlets • Weather-Resistant Outlets • Outdoor Electrical Outlets • 240V Receptacles\n\n2. LIGHT SWITCHES & CONTROLS\n   Standard Toggle Switches • Decora / Rocker Switches • Single-Pole Switches • 3-Way Switches • 4-Way Switches • Dimmer Switches • Smart Switches • Motion Sensor Switches • Fan Speed Controls\n\n3. LIGHTING INSTALLATION\n   LED Recessed Lighting • Wafer LED Lights • Pendant Lights • Chandeliers • Ceiling Lights • Under-Cabinet Lighting • Outdoor Security Lighting • Landscape Lighting\n\n4. ELECTRICAL PANELS & UPGRADES\n   100 Amp Electrical Panels • 200 Amp Electrical Panels • Panel Replacement • Panel Upgrades • Main Breaker Panels • Subpanels\n\n5. BREAKERS & SURGE PROTECTION\n   Standard Circuit Breakers • GFCI Circuit Breakers • AFCI Circuit Breakers • Dual-Function AFCI/GFCI • Whole-Home Surge Protectors • Panel Surge Protection • Breaker Replacement • Circuit Additions\n\n6. EV CHARGER INSTALLATION\n   Tesla Wall Connectors • Level 2 EV Chargers • 240V Charging Circuits\n\n7. ELECTRICAL WIRING & EQUIPMENT\n   New Electrical Circuits • EMT Conduit Installation • Electrical Disconnects • Dedicated Circuits • Equipment Connections • Commercial Installations\n\n8. CEILING FANS\n   Ceiling Fan Installation • Fan Replacement • Fan Controls • Fan/Light Combo Controls\n\n💯 Licensed & Insured  •  ⏱️ Fast Scheduling  •  📝 FREE Estimates\n\n📞 Call or text: (404) 690-5929\n📍 Residential & Commercial – All of Metro Atlanta"
+  },
+  {
+   "image": "assets/01-Outlets-and-Receptacles.jpg",
+   "label": "Outlets & Receptacles",
+   "text": "⚡ OUTLETS & RECEPTACLES – PRODUCTS + INSTALLATION ⚡\n\nNeed more outlets, GFCI protection, or a 240V plug for a dryer, welder or charger? We supply and install them.\n\n✅ Standard 15 Amp Outlets\n✅ 20 Amp Outlets\n✅ GFCI Outlets\n✅ USB Charging Outlets\n✅ Weather-Resistant Outlets\n✅ Outdoor Electrical Outlets\n✅ 240V Receptacles\n\n💯 Licensed & Insured  •  ⏱️ Fast Scheduling  •  📝 FREE Estimates\n\n📞 Call or text for a free quote: (404) 690-5929\n📍 Serving all of Metro Atlanta – Residential & Commercial\n\n— RA POWER ELECTRIC"
+  },
+  {
+   "image": "assets/02-Light-Switches-and-Controls.jpg",
+   "label": "Light Switches & Controls",
+   "text": "⚡ LIGHT SWITCHES & CONTROLS – PRODUCTS + INSTALLATION ⚡\n\nUpgrade old switches to dimmers, smart switches, motion sensors or 3-way/4-way controls. We supply and install them.\n\n✅ Standard Toggle Switches\n✅ Decora / Rocker Switches\n✅ Single-Pole Switches\n✅ 3-Way Switches\n✅ 4-Way Switches\n✅ Dimmer Switches\n✅ Smart Switches\n✅ Motion Sensor Switches\n✅ Fan Speed Controls\n\n💯 Licensed & Insured  •  ⏱️ Fast Scheduling  •  📝 FREE Estimates\n\n📞 Call or text for a free quote: (404) 690-5929\n📍 Serving all of Metro Atlanta – Residential & Commercial\n\n— RA POWER ELECTRIC"
+  },
+  {
+   "image": "assets/03-Lighting-Installation.jpg",
+   "label": "Lighting Installation",
+   "text": "⚡ LIGHTING INSTALLATION – PRODUCTS + INSTALLATION ⚡\n\nBrighten up your home or business with recessed, wafer, pendant, under-cabinet, security or landscape lighting. We supply and install it.\n\n✅ LED Recessed Lighting\n✅ Wafer LED Lights\n✅ Pendant Lights\n✅ Chandeliers\n✅ Ceiling Lights\n✅ Under-Cabinet Lighting\n✅ Outdoor Security Lighting\n✅ Landscape Lighting\n\n💯 Licensed & Insured  •  ⏱️ Fast Scheduling  •  📝 FREE Estimates\n\n📞 Call or text for a free quote: (404) 690-5929\n📍 Serving all of Metro Atlanta – Residential & Commercial\n\n— RA POWER ELECTRIC"
+  },
+  {
+   "image": "assets/04-Electrical-Panels-and-Upgrades.jpg",
+   "label": "Electrical Panels & Upgrades",
+   "text": "⚡ ELECTRICAL PANELS & UPGRADES – PRODUCTS + INSTALLATION ⚡\n\nOld 100A panel? Breakers tripping? Adding an EV, AC or addition? We supply and install 100A and 200A panels, subpanels and full upgrades.\n\n✅ 100 Amp Electrical Panels\n✅ 200 Amp Electrical Panels\n✅ Panel Replacement\n✅ Panel Upgrades\n✅ Main Breaker Panels\n✅ Subpanels\n\n💯 Licensed & Insured  •  ⏱️ Fast Scheduling  •  📝 FREE Estimates\n\n📞 Call or text for a free quote: (404) 690-5929\n📍 Serving all of Metro Atlanta – Residential & Commercial\n\n— RA POWER ELECTRIC"
+  },
+  {
+   "image": "assets/05-Breakers-and-Surge-Protection.jpg",
+   "label": "Breakers & Surge Protection",
+   "text": "⚡ BREAKERS & SURGE PROTECTION – PRODUCTS + INSTALLATION ⚡\n\nProtect your home and electronics with the right breakers and whole-home surge protection. We supply and install them.\n\n✅ Standard Circuit Breakers\n✅ GFCI Circuit Breakers\n✅ AFCI Circuit Breakers\n✅ Dual-Function AFCI/GFCI\n✅ Whole-Home Surge Protectors\n✅ Panel Surge Protection\n✅ Breaker Replacement\n✅ Circuit Additions\n\n💯 Licensed & Insured  •  ⏱️ Fast Scheduling  •  📝 FREE Estimates\n\n📞 Call or text for a free quote: (404) 690-5929\n📍 Serving all of Metro Atlanta – Residential & Commercial\n\n— RA POWER ELECTRIC"
+  },
+  {
+   "image": "assets/06-EV-Charger-Installation.jpg",
+   "label": "EV Charger Installation",
+   "text": "⚡ EV CHARGER INSTALLATION – PRODUCTS + INSTALLATION ⚡\n\nCharge your EV at home overnight. We install Tesla Wall Connectors, Level 2 chargers and the 240V circuit to run them.\n\n✅ Tesla Wall Connectors\n✅ Level 2 EV Chargers\n✅ 240V Charging Circuits\n\n💯 Licensed & Insured  •  ⏱️ Fast Scheduling  •  📝 FREE Estimates\n\n📞 Call or text for a free quote: (404) 690-5929\n📍 Serving all of Metro Atlanta – Residential & Commercial\n\n— RA POWER ELECTRIC"
+  },
+  {
+   "image": "assets/07-Electrical-Wiring-and-Equipment.jpg",
+   "label": "Electrical Wiring & Equipment",
+   "text": "⚡ ELECTRICAL WIRING & EQUIPMENT – PRODUCTS + INSTALLATION ⚡\n\nNew circuits, dedicated lines, conduit runs, disconnects and equipment hookups for homes and businesses. We supply and install it all.\n\n✅ New Electrical Circuits\n✅ EMT Conduit Installation\n✅ Electrical Disconnects\n✅ Dedicated Circuits\n✅ Equipment Connections\n✅ Commercial Installations\n\n💯 Licensed & Insured  •  ⏱️ Fast Scheduling  •  📝 FREE Estimates\n\n📞 Call or text for a free quote: (404) 690-5929\n📍 Serving all of Metro Atlanta – Residential & Commercial\n\n— RA POWER ELECTRIC"
+  },
+  {
+   "image": "assets/08-Ceiling-Fans.jpg",
+   "label": "Ceiling Fans",
+   "text": "⚡ CEILING FANS – PRODUCTS + INSTALLATION ⚡\n\nNew fan, replacement fan, or better controls? We supply and install ceiling fans and fan/light controls.\n\n✅ Ceiling Fan Installation\n✅ Fan Replacement\n✅ Fan Controls\n✅ Fan/Light Combo Controls\n\n💯 Licensed & Insured  •  ⏱️ Fast Scheduling  •  📝 FREE Estimates\n\n📞 Call or text for a free quote: (404) 690-5929\n📍 Serving all of Metro Atlanta – Residential & Commercial\n\n— RA POWER ELECTRIC"
+  },
+  {
+   "image": "assets/ra-ad-1.jpg",
+   "extra_image": "assets/ra-ad-2.jpg",
+   "label": "Panel upgrade / 200A / EV charger (day 1 ad)",
+   "text": "⚡ Upgrade Your Power. Charge Your EV at Home. ⚡\n\nRA POWER ELECTRIC is now booking Panel Upgrades, 200 Amp Service Upgrades & EV Charger Installations across Metro Atlanta! 🔌🚗\n\nSigns it's time to upgrade:\n🔸 Breakers keep tripping\n🔸 Old 100A or 150A panel (or an old fuse box)\n🔸 Adding an EV, hot tub, AC unit or home addition\n🔸 Flickering lights or a panel that's warm to the touch\n\n✅ Electrical Panel Upgrade & Replacement\n✅ 200 Amp Electrical Service Upgrade\n✅ Level 2 EV Charger Installation\n✅ Lighting, outlets, circuits, fans & commercial service\n\n💯 Licensed & Insured\n⏱️ Fast Scheduling\n🧹 Clean Work, Every Time\n📝 FREE Estimates\n\n📞 Call/Text: (404) 690-5929\n📧 info@rapowerga.com\n🌐 rapowerga.com\n\nServing ALL of Metro Atlanta 🍑 Residential & Commercial"
+  }
+ ],
+ "marketplace_listed": [
+  "200 Amp Main Breaker Panel",
+  "52\" Ceiling Fan with LED Light",
+  "6\" LED Recessed Lights (6-Pack)",
+  "Level 2 EV Charger 48A (pending identity check)",
+  "Whole-Home Surge Protector (pending identity check)"
+ ],
+ "marketplace_description_footer": "⚡ PROFESSIONAL INSTALLATION AVAILABLE ⚡\nRA Power Electric – licensed & insured electricians serving all of Metro Atlanta. We can supply the part AND install it.\n\nMessage here or call/text (404) 690-5929 for a FREE installation quote."
+}
