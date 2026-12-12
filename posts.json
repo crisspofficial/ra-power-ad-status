@@ -106,5 +106,17 @@
   "6 LED Recessed Lights",
   "52\" Ceiling Fan",
   "Whole-Home Surge Protector – need real photos saved to the iPhone first"
- ]
+ ],
+ "job_photos": {
+  "_note": "Real RA Power job photos (from @rapowerelectricga, AirDropped Dec 12). Metadata stripped. Use for posts where the photo matches the product.",
+  "assets/ra-graphic-panel-200a-ev.jpg": "RA ad graphic – panel upgrades, 200 amp service, EV charger installation, (404) 690-5929",
+  "assets/job-panel-upgrade-before-after.jpg": "Service panel upgrade before/after",
+  "assets/job-panel-before-in-progress.jpg": "Panel before / in progress",
+  "assets/job-service-upgrade-meter.jpg": "Service panel upgrade – new meter on house siding",
+  "assets/job-ceiling-fan-wood-beams.jpg": "Ceiling fan installed on wood beams (with wall sconce)",
+  "assets/job-hallway-recessed-led-lighting.jpg": "Hallway with recessed light + LED cove lighting",
+  "assets/job-led-ring-light-before-after.jpg": "LED ring light fixture before/after",
+  "assets/job-pool-pavilion-lighting.jpg": "Outdoor pool pavilion ceiling lighting",
+  "assets/job-warehouse-conduit-lighting.jpg": "Commercial warehouse conduit + lighting install"
+ }
 }
