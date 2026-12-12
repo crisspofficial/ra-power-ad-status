@@ -1,22 +1,111 @@
 {
-  "client": "RA Power Electric",
-  "campaign_start": "2026-12-11",
-  "campaign_days": 30,
-  "phone": "(404) 690-5929",
-  "updated": "2026-12-11T13:00:00-05:00",
-  "ads": [
-    {"date": "2026-12-11", "platform": "Facebook Marketplace", "title": "200 Amp Main Breaker Panel (40-Space) – Installation Available", "price": "$220", "url": "https://www.facebook.com/marketplace/item/1097685783330262/", "status": "Live"},
-    {"date": "2026-12-11", "platform": "Facebook Marketplace", "title": "52\" Ceiling Fan with LED Light – Installation Available", "price": "$130", "url": "https://www.facebook.com/marketplace/item/1564074175531073/", "status": "Live"},
-    {"date": "2026-12-11", "platform": "Facebook Marketplace", "title": "6\" LED Recessed Lights (6-Pack) – Installation Available", "price": "$60", "url": "https://www.facebook.com/marketplace/item/1692092715716536/", "status": "Live"},
-    {"date": "2026-12-11", "platform": "Facebook Marketplace", "title": "Level 2 EV Charger 48A (Hardwired) – Installation Available", "price": "$499", "url": "", "status": "Pending – Facebook identity check"},
-    {"date": "2026-12-11", "platform": "Facebook Marketplace", "title": "Whole-Home Surge Protector (Type 2) – Installation Available", "price": "$110", "url": "", "status": "Pending – Facebook identity check"},
-    {"date": "2026-12-11", "platform": "Facebook Group", "title": "Panel Upgrade / 200A Service / EV Charger ad – Builders, Contractors, Realtors of Atlanta (64K members)", "price": "", "url": "https://www.facebook.com/groups/526769425502331/posts/1735343127978282/", "status": "Live"},
-    {"date": "2026-12-11", "platform": "Facebook Group", "title": "Panel Upgrade / 200A Service / EV Charger ad – Home Improvement Contractors in Atlanta", "price": "", "url": "https://www.facebook.com/groups/590382953426257/posts/1228849936246219/", "status": "Live"},
-    {"date": "2026-12-11", "platform": "Facebook Group", "title": "Panel Upgrade / 200A Service / EV Charger ad – South Atlanta Contractors & Homeowners Connection", "price": "", "url": "https://www.facebook.com/groups/628345888333606/posts/1913679833133532/", "status": "Live"},
-    {"date": "2026-12-11", "platform": "Facebook Group", "title": "Panel Upgrade / 200A Service / EV Charger ad – Contractors And Referrals In Atlanta", "price": "", "url": "", "status": "Declined by group admin"},
-    {"date": "2026-12-11", "platform": "Facebook Group", "title": "Panel Upgrade / 200A Service / EV Charger ad – Atlanta Home Remodeling and Local Contractors", "price": "", "url": "", "status": "Removed by group"}
-  ],
-  "profiles": [
-    {"label": "All Marketplace listings (seller profile)", "url": "https://www.facebook.com/marketplace/profile/100057542336356/"}
-  ]
+ "client": "RA Power Electric",
+ "campaign_start": "2026-12-11",
+ "campaign_days": 30,
+ "phone": "(404) 690-5929",
+ "updated": "2026-12-12T07:15:00-05:00",
+ "ads": [
+  {
+   "date": "2026-12-11",
+   "platform": "Facebook Marketplace",
+   "title": "200A Panel Upgrade Installed – $1,800 to $2,500+",
+   "price": "$1,800–$2,500+ installed",
+   "url": "https://www.facebook.com/marketplace/item/1097685783330262/",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "Facebook Marketplace",
+   "title": "52\" Ceiling Fan with LED Light – Installed $130",
+   "price": "$130 installed",
+   "url": "https://www.facebook.com/marketplace/item/1564074175531073/",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "Facebook Marketplace",
+   "title": "6 LED Recessed Lights Installed – $1,800",
+   "price": "$1,800 installed (6 lights)",
+   "url": "https://www.facebook.com/marketplace/item/1692092715716536/",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "Facebook Marketplace",
+   "title": "Level 2 EV Charger 48A Installed – $500 to $650+",
+   "price": "$500–$650+ installed",
+   "url": "",
+   "status": "Pending – Facebook identity check"
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "Facebook Marketplace",
+   "title": "Whole-Home Surge Protector Installed – $350 to $500",
+   "price": "$350–$500 installed",
+   "url": "",
+   "status": "Pending – Facebook identity check"
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "Facebook Group",
+   "title": "Panel Upgrade / 200A Service / EV Charger ad – Builders, Contractors, Realtors of Atlanta (64K members)",
+   "price": "",
+   "url": "https://www.facebook.com/groups/526769425502331/posts/1735343127978282/",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "Facebook Group",
+   "title": "Panel Upgrade / 200A Service / EV Charger ad – Home Improvement Contractors in Atlanta",
+   "price": "",
+   "url": "https://www.facebook.com/groups/590382953426257/posts/1228849936246219/",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "Facebook Group",
+   "title": "Panel Upgrade / 200A Service / EV Charger ad – South Atlanta Contractors & Homeowners Connection",
+   "price": "",
+   "url": "https://www.facebook.com/groups/628345888333606/posts/1913679833133532/",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "Facebook Group",
+   "title": "Panel Upgrade / 200A Service / EV Charger ad – Contractors And Referrals In Atlanta",
+   "price": "",
+   "url": "",
+   "status": "Declined by group admin"
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "Facebook Group",
+   "title": "Panel Upgrade / 200A Service / EV Charger ad – Atlanta Home Remodeling and Local Contractors",
+   "price": "",
+   "url": "",
+   "status": "Removed by group"
+  },
+  {
+   "date": "2026-12-12",
+   "platform": "OfferUp",
+   "title": "200 Amp Main Breaker Panel – $220 part / $1,800–$2,500+ installed",
+   "price": "$220 (part only); $1,800–$2,500+ installed",
+   "url": "https://offerup.co/HHhXDNrdO8b",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-12",
+   "platform": "OfferUp",
+   "title": "Level 2 EV Charger 48A – $499 part / $500–$650+ installed",
+   "price": "$499 (part only); $500–$650+ installed",
+   "url": "https://offerup.co/qLCv3bAdO8b",
+   "status": "Live"
+  }
+ ],
+ "profiles": [
+  {
+   "label": "All Marketplace listings (seller profile)",
+   "url": "https://www.facebook.com/marketplace/profile/100057542336356/"
+  }
+ ]
 }

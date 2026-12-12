@@ -86,11 +86,25 @@
   }
  ],
  "marketplace_listed": [
-  "200 Amp Main Breaker Panel",
-  "52\" Ceiling Fan with LED Light",
-  "6\" LED Recessed Lights (6-Pack)",
-  "Level 2 EV Charger 48A (pending identity check)",
-  "Whole-Home Surge Protector (pending identity check)"
+  "200A Panel Upgrade – Installed ($1,800–$2,500+)",
+  "52\" Ceiling Fan – Installed ($130)",
+  "6 LED Recessed Lights – Installed ($1,800)",
+  "Level 2 EV Charger 48A – Installed ($500–$650+) (pending identity check)",
+  "Whole-Home Surge Protector – Installed ($350–$500) (pending identity check)"
  ],
- "marketplace_description_footer": "⚡ PROFESSIONAL INSTALLATION AVAILABLE ⚡\nRA Power Electric – licensed & insured electricians serving all of Metro Atlanta. We can supply the part AND install it.\n\nMessage here or call/text (404) 690-5929 for a FREE installation quote."
+ "marketplace_description_footer": "Price shown is INSTALLED (part + professional installation) by RA Power Electric – licensed & insured electricians serving all of Metro Atlanta.\n\nMessage here or call/text (404) 690-5929 for a FREE estimate.",
+ "marketplace_prices_note": "Client-approved installed prices (part + installation), set 2026-12-11. Marketplace price field = low end; full range in title/description.",
+ "marketplace_pending_listing_ids": {
+  "Level 2 EV Charger": "2392765651570038",
+  "Whole-Home Surge Protector": "1013289801339314"
+ },
+ "offerup_listed": [
+  "200 Amp Main Breaker Panel – $220 part ($1,800–$2,500+ installed) – https://offerup.co/HHhXDNrdO8b",
+  "Level 2 EV Charger 48A – $499 part ($500–$650+ installed) – https://offerup.co/qLCv3bAdO8b"
+ ],
+ "offerup_todo": [
+  "6 LED Recessed Lights",
+  "52\" Ceiling Fan",
+  "Whole-Home Surge Protector – need real photos saved to the iPhone first"
+ ]
 }
