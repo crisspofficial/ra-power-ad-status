@@ -3,7 +3,7 @@
  "campaign_start": "2026-12-11",
  "campaign_days": 30,
  "phone": "(404) 690-5929",
- "updated": "2026-12-12T07:15:00-05:00",
+ "updated": "2026-12-12T07:50:00-05:00",
  "ads": [
   {
    "date": "2026-12-11",
@@ -99,6 +99,30 @@
    "title": "Level 2 EV Charger 48A – $499 part / $500–$650+ installed",
    "price": "$499 (part only); $500–$650+ installed",
    "url": "https://offerup.co/qLCv3bAdO8b",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-12",
+   "platform": "OfferUp",
+   "title": "6 LED Recessed Lights – $60 part (all 6) / $1,800 installed",
+   "price": "$60 (part only, all 6); $1,800 installed",
+   "url": "https://offerup.co/LFfGv4SfO8b",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-12",
+   "platform": "OfferUp",
+   "title": "52\" Ceiling Fan with LED Light – $130 installed",
+   "price": "$130 installed (standard-height ceiling)",
+   "url": "https://offerup.co/ObFyOF1fO8b",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-12",
+   "platform": "OfferUp",
+   "title": "Whole-Home Surge Protector – $110 part / $350–$500 installed",
+   "price": "$110 (part only); $350–$500 installed",
+   "url": "https://offerup.co/A0NCLYbgO8b",
    "status": "Live"
   }
  ],
