@@ -3,7 +3,7 @@
  "campaign_start": "2026-12-11",
  "campaign_days": 30,
  "phone": "(404) 690-5929",
- "updated": "2026-12-13T22:40:00-05:00",
+ "updated": "2026-12-14T13:26:01-05:00",
  "ads": [
   {
    "date": "2026-12-11",
@@ -131,6 +131,30 @@
    "title": "Electrical Parts: 200A Panel, EV Charger, Surge, LED Lights, Fan – Atlanta general for sale (parts + installed prices)",
    "price": "from $60 (parts); installed prices in post",
    "url": "https://atlanta.craigslist.org/atl/for/d/atlanta-electrical-parts-200a-panel-ev/8014955520.html",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-14",
+   "platform": "Facebook Group",
+   "title": "Light Switches & Controls ad – Builders, Contractors, Realtors of Atlanta (64K members)",
+   "price": "",
+   "url": "",
+   "status": "Pending group approval"
+  },
+  {
+   "date": "2026-12-14",
+   "platform": "Facebook Group",
+   "title": "Light Switches & Controls ad – Home Improvement Contractors in Atlanta",
+   "price": "",
+   "url": "https://www.facebook.com/groups/590382953426257/posts/1232177399246806/",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-14",
+   "platform": "Facebook Group",
+   "title": "Light Switches & Controls ad – South Atlanta Contractors & Homeowners Connection",
+   "price": "",
+   "url": "https://www.facebook.com/groups/628345888333606/posts/1917096912791824/",
    "status": "Live"
   }
  ],
