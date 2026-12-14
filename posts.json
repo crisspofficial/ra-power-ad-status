@@ -90,13 +90,12 @@
   "52\" Ceiling Fan – Installed ($130)",
   "6 LED Recessed Lights – Installed ($1,800)",
   "Level 2 EV Charger 48A – Installed ($500–$650+) (pending identity check)",
-  "Whole-Home Surge Protector – Installed ($350–$500) (pending identity check)"
+  "Whole-Home Surge Protector – Installed ($350–$500)"
  ],
  "marketplace_description_footer": "Price shown is INSTALLED (part + professional installation) by RA Power Electric – licensed & insured electricians serving all of Metro Atlanta.\n\nMessage here or call/text (404) 690-5929 for a FREE estimate.",
  "marketplace_prices_note": "Client-approved installed prices (part + installation), set 2026-12-11. Marketplace price field = low end; full range in title/description.",
  "marketplace_pending_listing_ids": {
-  "Level 2 EV Charger": "2392765651570038",
-  "Whole-Home Surge Protector": "1013289801339314"
+  "Level 2 EV Charger": "2392765651570038"
  },
  "offerup_listed": [
   "200 Amp Main Breaker Panel – $220 part ($1,800–$2,500+ installed) – https://offerup.co/HHhXDNrdO8b",

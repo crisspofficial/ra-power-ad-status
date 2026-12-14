@@ -3,7 +3,7 @@
  "campaign_start": "2026-12-11",
  "campaign_days": 30,
  "phone": "(404) 690-5929",
- "updated": "2026-12-12T09:05:00-05:00",
+ "updated": "2026-12-13T22:40:00-05:00",
  "ads": [
   {
    "date": "2026-12-11",
@@ -42,8 +42,8 @@
    "platform": "Facebook Marketplace",
    "title": "Whole-Home Surge Protector Installed – $350 to $500",
    "price": "$350–$500 installed",
-   "url": "",
-   "status": "Pending – Facebook identity check"
+   "url": "https://www.facebook.com/marketplace/item/1013289801339314/",
+   "status": "Live"
   },
   {
    "date": "2026-12-11",
