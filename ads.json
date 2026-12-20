@@ -3,7 +3,7 @@
  "campaign_start": "2026-12-11",
  "campaign_days": 30,
  "phone": "(404) 690-5929",
- "updated": "2026-12-20T14:47:29-05:00",
+ "updated": "2026-12-20T18:53:46-05:00",
  "ads": [
   {
    "date": "2026-12-11",
@@ -179,6 +179,14 @@
    "title": "Ceiling Fans ad – South Atlanta Contractors & Homeowners Connection",
    "price": "",
    "url": "https://www.facebook.com/groups/628345888333606/posts/1923489798819202/",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-20",
+   "platform": "Craigslist",
+   "title": "52\" Ceiling Fan with LED Light – New – Installed $130 (Atlanta general for sale)",
+   "price": "$130 installed",
+   "url": "https://atlanta.craigslist.org/atl/for/d/atlanta-52-ceiling-fan-with-led-light/8019201018.html",
    "status": "Live"
   }
  ],
