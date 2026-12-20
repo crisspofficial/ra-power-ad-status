@@ -3,7 +3,7 @@
  "campaign_start": "2026-12-11",
  "campaign_days": 30,
  "phone": "(404) 690-5929",
- "updated": "2026-12-14T13:26:01-05:00",
+ "updated": "2026-12-20T13:55:56-05:00",
  "ads": [
   {
    "date": "2026-12-11",
@@ -138,8 +138,8 @@
    "platform": "Facebook Group",
    "title": "Light Switches & Controls ad – Builders, Contractors, Realtors of Atlanta (64K members)",
    "price": "",
-   "url": "",
-   "status": "Pending group approval"
+   "url": "https://www.facebook.com/groups/526769425502331/posts/1738752374304024/",
+   "status": "Live"
   },
   {
    "date": "2026-12-14",
@@ -155,6 +155,30 @@
    "title": "Light Switches & Controls ad – South Atlanta Contractors & Homeowners Connection",
    "price": "",
    "url": "https://www.facebook.com/groups/628345888333606/posts/1917096912791824/",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-20",
+   "platform": "Facebook Group",
+   "title": "Ceiling Fans ad – Builders, Contractors, Realtors of Atlanta (64K members)",
+   "price": "",
+   "url": "",
+   "status": "Pending group approval"
+  },
+  {
+   "date": "2026-12-20",
+   "platform": "Facebook Group",
+   "title": "Ceiling Fans ad – Home Improvement Contractors in Atlanta",
+   "price": "",
+   "url": "https://www.facebook.com/groups/590382953426257/posts/1238420261955853/",
+   "status": "Live"
+  },
+  {
+   "date": "2026-12-20",
+   "platform": "Facebook Group",
+   "title": "Ceiling Fans ad – South Atlanta Contractors & Homeowners Connection",
+   "price": "",
+   "url": "https://www.facebook.com/groups/628345888333606/posts/1923489798819202/",
    "status": "Live"
   }
  ],
